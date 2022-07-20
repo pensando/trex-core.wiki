@@ -12,9 +12,8 @@
 
 ## Steps needed to run TRex on Capri
 _Before running this, please make sure you have completed the **One Time Set Up Section Above**_
-1. Open up one terminal and `cd` into the `/trex-core/scripts/` directory, and run the command `./t-rex-64 -c 4 -i --astf`. This starts up TRex with ASTF mode and 4 cores. Note that you can also set the verbosity by using `-v <verbosity level>`, and the higher the value, the more debug information it gets printed[^note].
+1. Open up one terminal and `cd` into the `/trex-core/scripts/` directory, and run the command `./t-rex-64 -c 4 -i --astf`. This starts up TRex with ASTF mode and 4 cores. Note that you can also set the verbosity by using `-v <verbosity level>`, and the higher the value, the more debug information it gets printed. You can see a more detailed stats by pressing the 't' key.
 2. Open up another terminal and `cd` into `/trex-core/scripts/` directory, and run the command `./trex-console`. Once the trex-console opens up, then you can run this command to send traffic `start -f astf/http_manual_commands.py -d 100 -m 10000`. Note that -d represents the duration of sending the traffic in seconds, and the -m means multiplier, i.e. how many packets you want to send per second here we have 10000 packets per second traffic for 100 seconds. 
 
 
 
-[^note]: You can see a more detailed stats by pressing the 't' key.
