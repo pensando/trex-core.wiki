@@ -16,4 +16,15 @@ _Before running this, please make sure you have completed the **One Time Set Up 
 2. Open up another terminal and `cd` into `/trex-core/scripts/` directory, and run the command `./trex-console`. Once the trex-console opens up, then you can run this command to send traffic `start -f astf/http_manual_commands.py -d 100 -m 10000`. Note that -d represents the duration of sending the traffic in seconds, and the -m means multiplier, i.e. how many packets you want to send per second here we have 10000 packets per second traffic for 100 seconds. 
 
 
+***
+
+## Detailed command line arguments explanation:
+* If you want to run STL mode with 8 cores, then you can use the command `./t-rex-64 -c 8 -i`
+* If you want to send traffic in STL mode, you can use `start -f stl/udp_1pkt_simple.py -m 15mpps`, this will send 15 million packets per second traffic. 
+* If you want to change the packet that is used to generate traffic, you can go into `/stl/` or `/astf/` folder to pick the one you want or add your own python file. 
+* In the trex-console, you can pause the traffic by using the command `pause` note that this command it's only supported when duration `-d` is not enabled
+* In the trex-console, you can resume the traffic by using the command `resume` note that this command it's only supported when duration `-d` is not enabled 
+* In the trewx-console, you can also stop the traffic by using the command `stop`
+
+
 
