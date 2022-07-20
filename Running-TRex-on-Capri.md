@@ -20,6 +20,7 @@ _Before running this, please make sure you have completed the **One Time Set Up 
 
 ## Detailed command line arguments explanation:
 * If you want to run STL mode with 8 cores, then you can use the command `./t-rex-64 -c 8 -i`
+* If you have a specific configuration for TRex other than the default `/etc/trex_cfg.yaml`, you can use this flag to tell TRex to use this configuration instead, `--cfg`
 * If you want to send traffic in STL mode, you can use `start -f stl/udp_1pkt_simple.py -m 15mpps`, this will send 15 million packets per second traffic. 
 * If you want to change the packet that is used to generate traffic, you can go into `/stl/` or `/astf/` folder to pick the one you want or add your own python file. 
 * In the trex-console, you can pause the traffic by using the command `pause` note that this command it's only supported when duration `-d` is not enabled
