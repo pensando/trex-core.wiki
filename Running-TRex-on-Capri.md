@@ -20,7 +20,13 @@
 
     > Driver: `net_ionic_pci`
 
-    > Trex bundle version: `v2.87.1` 
+    > Trex bundle version: `pen-v2.87.1` 
+    
+    > DPDK Version: 
+
+    > Firmware Version: 
+
+ 
 
 
 
