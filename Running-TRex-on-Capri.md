@@ -3,7 +3,8 @@
 2. Copy `penctl.token` from `sw/iota/scripts/penctl.token` to `/data` on the capri console.
 3. Reset the capri to factory default using command `penctl -a /data/penctl.token system factory-default` on the capri console. This will delete any stale configuration left on the NIC from previous runs. 
       > _**note**: if this command did not work you will need to copy `penctl` from `sw/nic/build/aarch64/iris/capri/bin/penctl` to `/data` on the capri console._
-5. Reboot the server.
+4. Reboot the server.
+5. Run this command to reinstall the driver `sudo /naples/nodeinit.sh --image /naples/drivers-linux-eth.tar.xz`
 
 ## Copy Trex bundle
 
