@@ -24,7 +24,9 @@
     
     > DPDK Version: 
 
-    > Firmware Version: 
+    > Firmware Version: `1.28.2-E-93`
+
+    > Software Pipeline: `iris` 
 
  
 
