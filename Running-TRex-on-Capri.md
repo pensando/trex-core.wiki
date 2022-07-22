@@ -10,7 +10,7 @@
 1. Run this command to copy the Trex bundle to a directory on the host. `sshpass -p "docker" scp -r root@10.8.109.7:/home/pen-v2.87.1.tar.gz <host dir>`
 
 ## Limitations
-* We are currently seeing some ierrors with STL mode, and this has an over all performance of trex application in STL mode and we are actively investigating this. [See the issue here. ](https://github.com/pensando/trex-core/issues/3) 
+* We are currently seeing some ierrors with STL mode, and this has an impact over all performance of trex application in STL mode and we are actively investigating this. [See the issue here. ](https://github.com/pensando/trex-core/issues/3) 
 * We are also seeing some keep alive drops with UDP protocol in ASTF mode. [See the issue here. ](https://github.com/pensando/trex-core/issues/4) 
 
 ## Testing results(Capri VS. Mellanox)
