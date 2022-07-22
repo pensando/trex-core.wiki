@@ -22,7 +22,7 @@
 
     > Trex bundle version: `v2.87-pen.1` 
     
-    > DPDK Version: 
+    > DPDK Version: `DPDK 20.02.0`
 
     > Firmware Version: `1.28.2-E-93`
 
