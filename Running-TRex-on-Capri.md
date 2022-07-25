@@ -8,7 +8,7 @@
 
 ## Copy Trex bundle
 1. Go to this [link](https://github.com/pensando/trex-core/releases/tag/v2.87-pen.1) and download the `v2.87-pen.1` trex bundle. 
-2. Copy the bundle over to a directory of your choice on the host. 
+2. Copy the bundle over to the `/home/` dir on the host. 
 
 ## Limitations
 * We are currently seeing some ierrors with STL mode, and this has an impact over all performance of trex application in STL mode and we are actively investigating this. [See the issue here. ](https://github.com/pensando/trex-core/issues/3) 
