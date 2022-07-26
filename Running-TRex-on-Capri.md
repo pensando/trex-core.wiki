@@ -11,7 +11,7 @@
 2. Copy the bundle over to the `/home/` dir on the host. 
 
 ## Limitations
-* We are currently seeing some ierrors with STL mode, and this has an impact over all performance of trex application in STL mode and we are actively investigating this. [See the issue here. ](https://github.com/pensando/trex-core/issues/3) 
+* We are currently seeing some ierrors with STL mode, and this has an impact over all performance of trex application in STL mode and we are actively investigating this. [See the issue here. ](https://github.com/pensando/trex-core/issues/3) We believe the issue is happening due to the lack of `rte_flow` support, the capability to install a filter which will drop all the rx packets for STL mode.
 * We are also seeing some keep alive drops with UDP protocol in ASTF mode. [See the issue here. ](https://github.com/pensando/trex-core/issues/4) 
 
 ## Testing results(Capri VS. Mellanox)
