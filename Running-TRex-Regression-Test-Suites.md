@@ -1,3 +1,4 @@
+### Running Regression Test
 To run the regression test, please follow the steps below:
 
 1. cd into `/scripts/` dir
