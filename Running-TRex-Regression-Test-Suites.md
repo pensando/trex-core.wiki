@@ -20,11 +20,6 @@ trex:
   cores          : 5
   modes          : ['loopback'] 
 
-  # interfaces: ['0000:14:00.0']
-  # port_info:
-  #       - ip: 1.1.1.1
-  #         default_gw: 2.2.2.2
-
 
   ### TRex configuration:
 # hostname        - can be DNS name or IP for the TRex machine for ssh to the box
